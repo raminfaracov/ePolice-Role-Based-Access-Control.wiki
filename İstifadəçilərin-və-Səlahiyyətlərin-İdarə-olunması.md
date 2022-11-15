@@ -47,7 +47,7 @@ Buradan siz istənilən alt proqramlardan birini seçməklə həmin alt proqram�
 
 ***
 
-## İstifadəçilərə qruplara üzv etmək
+## İstifadəçiləri qruplara üzv etmək
 
 Hər hansı bir istifadəçini sistemə daxil edəndən sonra, istifadəçilər siyahısında hər bir istifadəçinin qarşısında `Qruplar` adında bir düymə var. Bu düyməni vurduğumuz zaman həmin istifadəçini qruplara üzv etmək üçün olan bir pəncərə açılır. Pəncərədə sistemdə olan bütün qruplar göstərilir və siz həmin qruplardan istədiklərinizi seçməklə istifadəçini bu qruplara üzv seçmiş olursunuz. 
 
