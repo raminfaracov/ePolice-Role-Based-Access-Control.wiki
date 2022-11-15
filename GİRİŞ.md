@@ -1,3 +1,5 @@
+### İlkin məlumat
+
 `ePolis`-də siz birdən çox istifadəçi yarada və onlara müxtəlif rollar təyin edə bilərsiniz.
 
 Rol istifadəçiyə lazım olan sənədlərə daxil ola bilməsi üçün ona təyin edilmiş icazələr toplusudur. Məsələn, satış işçisinin satış əməliyyatlarına girişi lazımdır, lakin məzuniyyətləri təsdiqləmək imkanı olmayacaq.
