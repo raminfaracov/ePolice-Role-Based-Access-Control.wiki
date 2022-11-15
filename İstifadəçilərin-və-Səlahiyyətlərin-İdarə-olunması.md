@@ -1,6 +1,5 @@
 
 ## İstifadəçilərin əlavə olunması
-***
 
 Yeni bir istifadəçi yaratmaq üçün ilk öncə əsas menyudan
 
@@ -34,7 +33,7 @@ Sistemdə istifadəçilər haqqında daxil edilməsi məcbur olmayan əlavə mə
 
 
 ***
-
+***
 
 ## İstifadəçilərə rolların əlavə olunması
 
