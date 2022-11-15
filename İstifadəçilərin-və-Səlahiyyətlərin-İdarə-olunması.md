@@ -45,4 +45,10 @@ Hər hansı bir istifadəçini sistemə daxil edəndən sonra, istifadəçilər 
 
 Buradan siz istənilən alt proqramlardan birini seçməklə həmin alt proqramın altında olan rolların siyahısını görə bilərsiniz. Lazım olan rolları seçdikdən sonra aşağıdakı `Yaddaş` düyməsi vasitəsilə bu rolları həmin bu istifadəçiyə əlavə etmiş olursunuz.
 
+***
 
+## İstifadəçilərə qruplara üzv etmək
+
+Hər hansı bir istifadəçini sistemə daxil edəndən sonra, istifadəçilər siyahısında hər bir istifadəçinin qarşısında `Qruplar` adında bir düymə var. Bu düyməni vurduğumuz zaman həmin istifadəçini qruplara üzv etmək üçün olan bir pəncərə açılır. Pəncərədə sistemdə olan bütün qruplar göstərilir və siz həmin qruplardan istədiklərinizi seçməklə istifadəçini bu qruplara üzv seçmiş olursunuz. 
+
+Qrupların məqsədi gələcəkdə eyni rolların çoxlu sayda bir qrup istifadəçilərə bir-bir verilməməsi üçündür. Bu halda siz bir qrup yaradıb, sizə lazım olan istifadəçiləri həmin bu qrupa üzv edib və sonda bu qrupa rolları təyin etməklə siz avtomatik olaraq bu qrupa üzv olan bütün istifadəçilərə həmin bu rolları təyin etmiş olursunuz. Və ya əksinə. Qrupdan hər hansı bir rolu silməklə siz qrupda olan bütün istifadəçilərdən bu rolu silmiş olursunuz. 
