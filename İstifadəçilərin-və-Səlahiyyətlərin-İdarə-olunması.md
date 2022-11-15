@@ -33,20 +33,25 @@ Sistemdə istifadəçilər haqqında daxil edilməsi məcbur olmayan əlavə mə
 
 
 ***
-***
 
 ## İstifadəçilərə rolların əlavə olunması
 
-Hər hansı bir istifadəçini sistemə daxil edəndən sonra, istifadəçilər siyahısında hər bir istifadəçinin qarşısında `Rollar` adında bir düymə var. Bu düyməni vurduğumuz zaman həmin istifadəçiyə rolların əlavə edilməsi üçün olan bir pəncərə ekranda göstərilir. Bu pəncərədə ilkin olaraq daha oxunaqlı olması üçün **EPOLİS** layihəsi daxilində olan alt proqramların siyahısı göstərilir: 
+Hər hansı bir istifadəçini sistemə daxil edəndən sonra, istifadəçilər siyahısında hər bir istifadəçinin qarşısında `Rollar` adında bir düymə var. Bu düyməni vurduğumuz zaman həmin istifadəçiyə rolların əlavə edilməsi üçün olan bir pəncərə ekranda göstərilir. Bu pəncərədə ilkin olaraq daha oxunaqlı olması üçün **EPOLİS** layihəsi daxilində olan alt proqramların siyahısı göstərilir. Lakin siyahı ağac strukturu kimi alt siyahılardan ibarətdir. Hər bir əsas siyahının altında isə ona aid olan rolların siyahısı görünür. 
 * Anbar
 * Inventar
-* **AKIS (HR Kadr)**
+* AKIS (HR Kadr)
+    * İşçilərin daxil olunması
+    * Məzuniyyətlərin təyin edilməsi
+    * Ərizələrin yazılması
+    * Rəhbərlik Hesabatları
+    * Ezam sənədlərinin yazılması
+    * Bütövlükdə tam HR işləri
+    * Mövcud proqramın Admin səlahiyyətləri
 * ESD (Sənəd dövriyyəsi)
 * Mühasibatlıq
 
 Alt proqramlardan bizə lazım olanları seçib aşağıdakı olan `Davam et` düyməsini vurmaqla biz həmin bu alt proqramda olan rollarin siyahısını görəcəyik. 
-* İşçilərin daxil olunması
-* Məzuniyyətlərin təyin edilməsi
-* Ərizələrin yazılması
-* Rəhbərlik Hesabatları
+
+
+
 
