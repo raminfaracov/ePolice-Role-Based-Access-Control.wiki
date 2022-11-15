@@ -61,4 +61,6 @@ Hər hansı bir istifadəçini sistemə daxil edəndən sonra, istifadəçilər 
 
 
 
-**Qeyd**: _Qrupların məqsədi gələcəkdə eyni rolların çoxlu sayda bir qrup istifadəçilərə bir-bir verilməməsi üçündür. Bu halda siz bir qrup yaradıb, sizə lazım olan istifadəçiləri həmin bu qrupa üzv edib və sonda bu qrupa rolları təyin etməklə siz avtomatik olaraq bu qrupa üzv olan bütün istifadəçilərə həmin bu rolları təyin etmiş olursunuz. Və ya əksinə. Qrupdan hər hansı bir rolu silməklə siz qrupda olan bütün istifadəçilərdən bu rolu silmiş olursunuz._ 
+> **Qeyd:** Qrupların məqsədi gələcəkdə eyni rolların çoxlu sayda bir qrup istifadəçilərə bir-bir verilməməsi üçündür. Bu halda siz bir qrup yaradıb, sizə lazım olan istifadəçiləri həmin bu qrupa üzv edib və sonda bu qrupa rolları təyin etməklə siz avtomatik olaraq bu qrupa üzv olan bütün istifadəçilərə həmin bu rolları təyin etmiş olursunuz. Və ya əksinə. Qrupdan hər hansı bir rolu silməklə siz qrupda olan bütün istifadəçilərdən bu rolu silmiş olursunuz.
+
+
