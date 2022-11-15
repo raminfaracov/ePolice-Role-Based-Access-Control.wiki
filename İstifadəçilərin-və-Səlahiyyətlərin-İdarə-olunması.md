@@ -1,5 +1,6 @@
 
-# İstifadəçilərin əlavə olunması
+## İstifadəçilərin əlavə olunması
+***
 
 Yeni bir istifadəçi yaratmaq üçün ilk öncə əsas menyudan
 
@@ -32,8 +33,10 @@ Sistemdə istifadəçilər haqqında daxil edilməsi məcbur olmayan əlavə mə
 * Profil şəkli
 
 
+***
 
-# İstifadəçilərə rolların əlavə olunması
+
+## İstifadəçilərə rolların əlavə olunması
 
 Hər hansı bir istifadəçini sistemə daxil edəndən sonra, istifadəçilər siyahısında hər bir istifadəçinin qarşısında `Rollar` adında bir düymə var. Bu düyməni vurduğumuz zaman həmin istifadəçiyə rolların əlavə edilməsi üçün olan bir pəncərə ekranda göstərilir. Bu pəncərədə ilkin olaraq daha oxunaqlı olması üçün **EPOLİS** layihəsi daxilində olan alt proqramların siyahısı göstərilir: 
 * Anbar
@@ -47,13 +50,4 @@ Alt proqramlardan bizə lazım olanları seçib aşağıdakı olan `Davam et` d�
 * Məzuniyyətlərin təyin edilməsi
 * Ərizələrin yazılması
 * Rəhbərlik Hesabatları
-
-
-
-
-
-
-> Ana Səhifə > İstifadəçi və İcazələr > İstifadəçilər
-
-
 
