@@ -7,6 +7,7 @@ Rol istifadəçiyə lazım olan sənədlərə daxil ola bilməsi üçün ona tə
 `ePolis` sistemində istifadəçilər və onlara icazələrin verilməsi modulu əsas olaraq RBAC (Role Based Access Control) səviyyəsində qurulmuşdur. Əlavə olaraq istifadəçilərin və rolların qruplaşdırılması və icazələrin də həm qrupla, həm qrupsuz verilməsi imkanları nəzərdə tutulmuşdur. Sistemdə heç bir istifadəçi tərəfindən silinə və dəyişilə bilməyən və bütün səlahiyyətlərə malik olan `System Manager` adında bir rol və bu rola bağlı olan eyni qaydada toxunulmaz olan `admin` `(username:admin, password:admin)` adlı istifadəçi mövcuddur. İlkin quraşdırılma və nizamlama işləri bu istifadəçi ilə aparıla bilər.
 
 
+
 ## İstifadəçilərin əlavə olunması
 
 Yeni bir istifadəçi yaratmaq üçün ilk öncə əsas menyudan
