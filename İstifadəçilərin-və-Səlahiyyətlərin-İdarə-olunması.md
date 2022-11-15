@@ -12,6 +12,9 @@ menyusuna keçirik. Bu zaman ekranda açılmış pəncərədə ilkin olaraq sist
 * E-Poçt (_email_)
 * İstifadəçi şifrəsi (_password_)
 
+![add-user-details](https://user-images.githubusercontent.com/27957903/201926270-bed128fc-c88f-4843-b4eb-baa434dde5be.png)
+
+
 İstifadəçinin unikallığını qoruyan əsas sahələr isə bunlardır:
 * İstifadəçi adı (_username_)
 * E-Poçt (_email_)
@@ -37,6 +40,10 @@ Sistemdə istifadəçilər haqqında daxil edilməsi məcbur olmayan əlavə mə
 ## İstifadəçilərə rolların əlavə olunması
 
 Hər hansı bir istifadəçini sistemə daxil edəndən sonra, istifadəçilər siyahısında hər bir istifadəçinin qarşısında `Rollar` adında bir düymə var. Bu düyməni vurduğumuz zaman həmin istifadəçiyə rolların əlavə edilməsi üçün olan bir pəncərə ekranda göstərilir. Bu pəncərədə ilkin olaraq daha oxunaqlı olması üçün **EPOLİS** layihəsi daxilində olan alt proqramların siyahısı göstərilir. Lakin siyahı ağac strukturu kimi alt siyahılardan ibarətdir. Hər bir əsas siyahının altında isə ona aid olan rolların siyahısı görünür. 
+
+![UserRole](https://user-images.githubusercontent.com/27957903/201926359-a5e8b04b-0faa-474e-8289-13ea004a192f.png)
+
+
 * Anbar
 * Inventar
 * AKIS (HR Kadr)
