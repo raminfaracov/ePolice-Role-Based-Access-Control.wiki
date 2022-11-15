@@ -39,7 +39,15 @@ Sistemdə istifadəçilər haqqında daxil edilməsi məcbur olmayan əlavə mə
 
 ## İstifadəçilərə rolların əlavə olunması
 
-Hər hansı bir istifadəçini sistemə daxil edəndən sonra, istifadəçilər siyahısında hər bir istifadəçinin qarşısında `Rollar` adında bir düymə var. Bu düyməni vurduğumuz zaman həmin istifadəçiyə rolların əlavə edilməsi üçün olan bir pəncərə ekranda göstərilir. Bu pəncərədə ilkin olaraq daha oxunaqlı olması üçün **EPOLİS** layihəsi daxilində olan alt proqramları `(Anbar, Inventar, AKIS (HR Kadr), ESD (Sənəd dövriyyəsi), Mühasibatlıq)` seçmək üçün bir xana yerləşdirilmişdir. 
+Hər hansı bir istifadəçini sistemə daxil edəndən sonra, istifadəçilər siyahısında hər bir istifadəçinin qarşısında `Rollar` adında bir düymə var. Bu düyməni vurduğumuz zaman həmin istifadəçiyə rolların əlavə edilməsi üçün olan bir pəncərə ekranda göstərilir. Bu pəncərədə ilkin olaraq daha oxunaqlı olması üçün **EPOLİS** layihəsi daxilində olan alt proqramları 
+
+* Anbar 
+* Inventar 
+* AKIS (HR Kadr) 
+* ESD (Sənəd dövriyyəsi) 
+* Mühasibatlıq
+
+seçmək üçün bir xana yerləşdirilmişdir. 
 
 ![UserRole](https://user-images.githubusercontent.com/27957903/201926359-a5e8b04b-0faa-474e-8289-13ea004a192f.png)
 
